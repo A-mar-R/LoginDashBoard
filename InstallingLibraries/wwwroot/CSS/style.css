@@ -1,0 +1,101 @@
+﻿/* style.css */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height: 100vh;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    overflow: hidden;
+    position: relative;
+}
+
+/* Background Circles */
+
+body::before,
+body::after{
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(50px);
+}
+
+body::before{
+    width: 300px;
+    height: 300px;
+    background: rgba(255,255,255,0.2);
+    top: -100px;
+    left: -100px;
+}
+
+body::after{
+    width: 250px;
+    height: 250px;
+    background: rgba(255,255,255,0.15);
+    bottom: -100px;
+    right: -100px;
+}
+
+/* Glass Card */
+
+.glass-card{
+    width: 400px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* Inputs */
+
+.custom-input{
+    background: rgba(255,255,255,0.15);
+    border: none;
+    color: white;
+    padding: 12px;
+}
+
+.custom-input::placeholder{
+    color: rgba(255,255,255,0.7);
+}
+
+.custom-input:focus{
+    background: rgba(255,255,255,0.2);
+    color: white;
+    box-shadow: none;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+/* Button */
+
+.login-btn{
+    background: rgba(255,255,255,0.2);
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.3);
+    transition: 0.3s;
+}
+
+.login-btn:hover{
+    background: white;
+    color: black;
+}
+
+/* Link */
+
+.signup-link{
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.signup-link:hover{
+    text-decoration: underline;
+}
